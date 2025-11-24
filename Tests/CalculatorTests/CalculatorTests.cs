@@ -33,5 +33,40 @@ namespace CalculatorTests
             // divide by zero returns 0 (per implementation)
             Assert.Equal(0, _calc.Divide(5, 0));
         }
+        
+        [Theory]
+        [InlineData(2,3,5)]
+        [InlineData(-1,1,0)]
+        [InlineData(0,0,0)]
+        public void Add_Various(int a, int b, int expected)
+        {
+            Assert.Equal(expected, _calc.Add(a, b));
+        }
+
+        [Theory]
+        [InlineData(5,3,2)]
+        [InlineData(0,5,-5)]
+        public void Subtract_Various(int a, int b, int expected)
+        {
+            Assert.Equal(expected, _calc.Subtract(a, b));
+        }
+
+        [Theory]
+        [InlineData(2,3,6)]
+        [InlineData(-2,3,-6)]
+        [InlineData(0,5,0)]
+        public void Multiply_Various(int a, int b, int expected)
+        {
+            Assert.Equal(expected, _calc.Multiply(a, b));
+        }
+
+        [Theory]
+        [InlineData(10,2,5)]
+        [InlineData(7,2,3)] // integer division
+        [InlineData(-6,3,-2)]
+        public void Divide_Various(int a, int b, int expected)
+        {
+            Assert.Equal(expected, _calc.Divide(a, b));
+        }
     }
 }
