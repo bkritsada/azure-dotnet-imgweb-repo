@@ -1,0 +1,63 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Test results
+TestResults/
+**/TestResults/
+*.trx
+
+# Build artifacts
+*.dll
+*.exe
+*.app
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User secrets and development settings
+secrets.json
+appsettings.*.Development.json
+
+# Coverage and profiling
+coverage*
+coverage/
+*.coverage
+*.coveragexml
+
+# JetBrains
+_ReSharper*/
+*.DotSettings.user
+
+# Database files
+*.db
+*.sqlite
+
+# Misc
+*.vspscc
+*.vsscc
